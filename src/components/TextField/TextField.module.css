@@ -1,0 +1,51 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.inputWrapper input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  outline: none;
+}
+
+.inputWrapper input:focus {
+  border-color: #007bff;
+}
+
+.inputWrapper input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.inputError {
+  border-color: red !important;
+}
+
+.bottomRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-height: 20px; /* Чтобы не прыгала верстка */
+}
+
+.errorText {
+  color: red;
+  font-size: 12px;
+}
+
+.hintText {
+  color: #666;
+  font-size: 12px;
+}
+
+.counter {
+  color: #999;
+  font-size: 12px;
+  margin-left: auto;
+}
